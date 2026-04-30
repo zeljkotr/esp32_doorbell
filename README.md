@@ -131,89 +131,53 @@ Close and reopen Arduino IDE.
 * Save your **BOT TOKEN**
 
 ---
-
-## 2. Get Your Chat ID
-
-1. Send any message to your bot
-2. Open in browser:
-
-```
+2. Get Your Chat ID
+Send any message to your bot
+Open in browser:
 https://api.telegram.org/bot<TOKEN>/getUpdates
-```
-
-3. Find:
-
-```
+Find:
 "chat":{"id":123456789}
-``
 
-# ▶️ Upload Code to Board
-
-1. Click **Upload (→)** in Arduino IDE
-2. If upload fails:
-
-   * Press and hold **BOOT button**
-   * Click Upload
-   * Release when uploading starts
-
----
-
-# 🧪 Testing
-
-1. Open **Serial Monitor** (115200 baud)
-2. Press the button
-3. You should receive a Telegram message instantly
-
----
-
-# 🔊 Make It Ring (Not Just Notify)
+▶️ Upload Code to Board
+Click Upload (→) in Arduino IDE
+If upload fails:
+Press and hold BOOT button
+Click Upload
+Release when uploading starts
+🧪 Testing
+Open Serial Monitor (115200 baud)
+Press the button
+You should receive a Telegram message instantly
+🔊 Make It Ring (Not Just Notify)
 
 Telegram → Settings → Notifications → Custom Sound
 
 Or use automation apps:
 
-* MacroDroid
-* Tasker
+MacroDroid
+Tasker
 
 👉 Trigger loud ringtone when message arrives
 
----
-
-# 🚨 Troubleshooting
-
-## No COM Port
-
-* Install USB drivers (CP210x or CH340)
-
-
-
-* Use BOOT button during upload
-
-## No Telegram Message
-
-* Check WiFi credentials
-* Check bot token
-* Check chat ID
-
----
-
-# 🚀 Improvements
-
-* OLED display (show "Doorbell pressed")
-* Buzzer for local sound
-* Camera snapshot
-* LoRa long-range version
-* Custom mobile app (call-style ringing)
-
----
-
-# 📄 License
+🚨 Troubleshooting
+No COM Port
+Install USB drivers (CP210x or CH340)
+Upload Failed
+Use BOOT button during upload
+No Telegram Message
+Check WiFi credentials
+Check bot token
+Check chat ID
+🚀 Improvements
+OLED display (show "Doorbell pressed")
+Buzzer for local sound
+Camera snapshot
+LoRa long-range version
+Custom mobile app (call-style ringing)
+📄 License
 
 Free to use and modify.
 
----
-
-# 🙌 Author
+🙌 Author
 
 DIY ESP32 Project
-
